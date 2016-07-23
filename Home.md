@@ -18,7 +18,7 @@
 
 - Toggle activation through the command palette.
 
-- Compatible with Sublime Text 2 and Sublime Text 3.
+- Compatible with both Sublime Text 2 and Sublime Text 3.
 
 
 ## More Info
