@@ -1,6 +1,4 @@
-## License
-
-[MIT](http://opensource.org/licenses/MIT)
+License:  [MIT](http://opensource.org/licenses/MIT)
 
 
 
