@@ -1,7 +1,0 @@
-- [[Home]]
-- [[Installation]]
-- [[Usage]]
-- [[Changelog]]
-- [[Settings]]
-- [[Notes]]
-- [[Tips]]
