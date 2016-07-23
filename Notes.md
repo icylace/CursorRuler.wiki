@@ -11,13 +11,13 @@
 - After you save changes to your user settings or your CursorRuler settings the changes take effect once the cursor state changes.
 
 
-### Known Minor Bugs
+## Known Minor Bugs
 
 - If CursorRuler is added to the `ignored_packages` list in the user preferences then upon saving the preferences any open files that have cursor rulers on them will retain those rulers as permanent static rulers.  The only way to remove those static rulers would be to either no longer ignore the plugin or reopen the files that are affected.
 
 - On ST2 it doesn't work on previewed files.  Perhaps this is beneficial as an indicator for when you're looking at previewed files?
 
 
-### Related Plugins
+## Related Plugins
 
 [Cross](https://github.com/chancedai/sublime-cross) - I just found out about this today (2013-02-20).  This predates CursorRuler by about a month.
