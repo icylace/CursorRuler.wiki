@@ -288,15 +288,3 @@ as well as the gutter text background color:
 ## More Info
 
 - [[Release Notes]]
-
-
-
-
-## License
-
-[MIT](http://opensource.org/licenses/MIT)
-
-
-
-
-Have fun !
