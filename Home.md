@@ -21,13 +21,9 @@
 - Compatible with Sublime Text 2 and Sublime Text 3.
 
 
-## Installation
-
-See [[Installation]].
-
-
 ## More Info
 
+- [[Installation]]
 - [[Usage]]
 - [[Changelog]]
 - [[Settings]]
