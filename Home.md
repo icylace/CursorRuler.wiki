@@ -48,6 +48,7 @@ Having the plugin enabled is all that's required to start seeing your cursors ha
 
 ## More Info
 
+- [[Usage]]
 - [[Changelog]]
 - [[Settings]]
 - [[Notes]]
