@@ -122,5 +122,5 @@ as well as the gutter text background color:
 
 ## More Info
 
-- [[Release Notes]]
+- [[Changelog]]
 - [[Notes]]
