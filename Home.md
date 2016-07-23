@@ -19,13 +19,3 @@
 - Toggle activation through the command palette.
 
 - Compatible with both Sublime Text 2 and Sublime Text 3.
-
-
-## More Info
-
-- [[Installation]]
-- [[Usage]]
-- [[Changelog]]
-- [[Settings]]
-- [[Notes]]
-- [[Tips]]
