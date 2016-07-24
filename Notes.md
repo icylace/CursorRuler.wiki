@@ -4,7 +4,7 @@
 
 - The positioning of the cursor rulers is scaled according to the font size.  The larger the font size the greater the chance that gaps will get introduced into "thick" cursor ruler styles like the column highlighting style.  The size of the gaps are also dependent upon the font size.
 
-- Using the column-like highlighting style while using a variable-width font looks strange.  Perhaps this should considered a bug?
+- Using the column-like highlighting style while using a variable-width font looks strange.  Perhaps this should be considered a bug?
 
 - In ST3 build 3012 and older the `add_on_change()` method was not implemented and therefore CursorRuler will not use it.  In ST2 and also ST3 build 3013 and later it is available and CursorRuler will use it.
 
