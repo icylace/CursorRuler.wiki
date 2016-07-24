@@ -2,6 +2,7 @@
 
 2016-07-24
 
+- Fix for [#12](https://github.com/icylace/CursorRuler/issues/12):  The `sublime` module is sometimes unavailable for whatever reason.
 - Improved handling of the `rulers` and `cursor_rulers` settings when they have invalid values.
 
 
