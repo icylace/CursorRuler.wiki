@@ -15,7 +15,7 @@ To use custom settings first create a file called `CursorRuler.sublime-settings`
 
 ## `cursor_rulers`
 
-A list of column positions relative to the cursor position where dynamic cursor rulers appear.  They can be any decimal number.  0 represents the current cursor position so
+A list of column positions relative to the cursor position where dynamic rulers should appear.  They can be any decimal number.  0 represents the current cursor position so
 
 ```JSON
 {
@@ -39,7 +39,19 @@ if you wanted something thicker.  The default (what I personally use) which is
 }
 ```
 
-tries to be thick without being too distracting.  You could also try something like
+tries to be thick without being too distracting.  If for some reason you had set `cursor_rulers` to a nonsensical value like "foobar" then the default dynamic rulers will be used instead.
+
+If you didn't specify any dynamic ruler positions as in
+
+```JSON
+{
+  "cursor_rulers": []
+}
+```
+
+Then you won't see any dynamic rulers.  Why would you want to do this?  Not sure...yet.
+
+You could also try something like
 
 ```JSON
 {
