@@ -1,3 +1,10 @@
+## Unreleased
+
+2016-07-24
+
+- Improved handling of the `rulers` and `cursor_rulers` settings when they have invalid values.
+
+
 ## 1.1.5
 
 2016-07-16
