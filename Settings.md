@@ -39,9 +39,7 @@ if you wanted something thicker.  The default (what I personally use) which is
 }
 ```
 
-tries to be thick without being too distracting.  If for some reason you had set `cursor_rulers` to a nonsensical value like "foobar" then the default dynamic rulers will be used instead.
-
-If you didn't specify any dynamic ruler positions as in
+tries to be thick without being too distracting.  If you didn't specify any dynamic ruler positions as in
 
 ```JSON
 {
@@ -60,6 +58,8 @@ You could also try something like
 ```
 
 if you wanted to simulate **column highlighting!**  It's not perfect and can look a little odd at larger font sizes but it's the next-best thing to the real thing.
+
+If for some reason you had set `cursor_rulers` to a nonsensical value like "foobar" then the default dynamic rulers will be used instead.
 
 Now for some crazy stuff.  The following examples illustrate the silliness that's possible with multiple cursor rulers.
 
