@@ -20,4 +20,4 @@
 
 ## Related Plugins
 
-[Cross](https://github.com/chancedai/sublime-cross) - I found out about it on February 20, 2013.  This predates CursorRuler by about a month.
+[Cross](https://github.com/chancedai/sublime-cross) - I found out about it on February 20, 2013.  This plugin predates CursorRuler by about a month.
