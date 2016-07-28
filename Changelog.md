@@ -46,7 +46,7 @@
 - General code improvement.
 - The CursorRuler settings are now accessible from the "Preferences" -> "Package Settings" menu.
 - Fix for [#2](https://github.com/icylace/CursorRuler/issues/2):  Custom user settings were not being picked up.
-- Fix for [#3](https://github.com/icylace/CursorRuler/issues/3):  Default line wrapping was behaving unexpectedly.  Created a new command called [CursorRuler: Wrap Lines](https://github.com/icylace/CursorRuler#available-commands) for doing line wrapping properly.
+- Fix for [#3](https://github.com/icylace/CursorRuler/issues/3):  Default line wrapping was behaving unexpectedly.  Created a new command called [CursorRuler: Wrap Lines](https://github.com/icylace/CursorRuler/wiki/Usage#available-commands) for doing line wrapping properly.
 - Started using Package Control messages.
 - Updated README:
   - Made more use of GitHub Flavored Markdown.
