@@ -3,6 +3,7 @@
 2016-07-27
 
 - Fix for [#7](https://github.com/icylace/CursorRuler/issues/7):  Dynamic rulers were not being cleared when CursorRuler was disabled or toggled off.
+- Fix the toggled state of CursorRuler not staying persistent between restarts of Sublime Text.
 
 2016-07-24
 
