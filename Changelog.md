@@ -47,17 +47,24 @@
 - Fix for [#2](https://github.com/icylace/CursorRuler/issues/2):  Custom user settings were not being picked up.
 - Fix for [#3](https://github.com/icylace/CursorRuler/issues/3):  Default line wrapping was behaving unexpectedly.  Created a new command called [CursorRuler: Wrap Lines](https://github.com/icylace/CursorRuler#available-commands) for doing line wrapping properly.
 - Started using Package Control messages.
-- Updated README:  Made more use of GitHub Flavored Markdown.
-- Updated README:  Noted that one of the minor bugs is ST2-only.
-- Updated README:  Some minor rearrangement.  Also described how to access the settings through the menu.  Noted some stuff about the `Wrap Paragraph at Ruler` menu item.
+- Updated README:
+  - Made more use of GitHub Flavored Markdown.
+  - Noted that one of the minor bugs is ST2-only.
+  - Described how to access the settings through the menu.
+  - Noted some stuff about the `Wrap Paragraph at Ruler` menu item.
+  - Some minor rearrangement.
 
 2013-08-21
 
-- Updated README:  Added info for using custom settings.
+- Updated README:
+  - Added info for using custom settings.
 
 2013-04-27
 
-- Updated README:  Fixed a typo.  Added info for changing gutter text foreground color ([source](http://www.sublimetext.com/forum/viewtopic.php?f=3&t=6161#p26904)).  Also found out how to change gutter text background color and added that info too.
+- Updated README:
+  - Added info for changing gutter text foreground color ([source](http://www.sublimetext.com/forum/viewtopic.php?f=3&t=6161#p26904)).
+  - Found out how to change gutter text background color and added that info.
+  - Fixed a typo.
 
 
 ## 1.1.0
@@ -66,20 +73,24 @@
 
 - I decided to start using [Semantic Versioning](http://semver.org/) and have updated the readme and comments in the code where appropriate in order to reflect this.
 - Changed the way the Sublime Text version number is used in order to account for the build number.  This was done to take advantage of ST3 build 3013 now implementing the `add_on_change()` method.
-- Updated README:  Removed the "(coming soon)" from the "With Package Control" section because CursorRuler is now available through Package Control!
+- Updated README:
+  - Removed the "(coming soon)" from the "With Package Control" section because CursorRuler is now available through Package Control!
 
 2013-02-20
 
-- Updated README:  Added a reference to the Cross plugin.
+- Updated README:
+  - Added a reference to the Cross plugin.
 
 2013-02-14
 
-- Updated README:  Added more information about bugs.
+- Updated README:
+  - Added more information about bugs.
 
 2013-02-12
 
-- Updated README:  Updated the "Ruler Colors" section with more details about setting ruler colors.
-- Updated README:  Updated the "The Packages Folder for Sublime Text 2 and Sublime Text 3" section with details about another way of getting the packages folder path.
+- Updated README:
+  - Updated the "Ruler Colors" section with more details about setting ruler colors.
+  - Updated the "The Packages Folder for Sublime Text 2 and Sublime Text 3" section with details about another way of getting the packages folder path.
 
 
 ## 1.0.1
@@ -88,7 +99,8 @@
 
 - Fixed a missing attribute error at startup.  Thanks for catching it, [adzenith](https://github.com/adzenith)!
 - Included settings file improvements by [adzenith](https://github.com/adzenith).  Closes #1.
-- Updated README:  Made a note about the slightly quirky behavior after settings get updated.
+- Updated README:
+  - Made a note about the slightly quirky behavior after settings get updated.
 
 
 ## 1.0.0
