@@ -99,7 +99,7 @@
 2013-02-10
 
 - Fixed a missing attribute error at startup.  Thanks for catching it, [adzenith](https://github.com/adzenith)!
-- Included settings file improvements by [adzenith](https://github.com/adzenith).  Closes #1.
+- Close [#1](https://github.com/icylace/CursorRuler/issues/1):  Included settings file improvements by [adzenith](https://github.com/adzenith).
 - Updated README:
   - Made a note about the slightly quirky behavior after settings get updated.
 
