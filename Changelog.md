@@ -2,7 +2,7 @@
 
 2016-07-27
 
-- Fix for #7:  Dynamic rulers were not being cleared when CursorRuler was disabled or toggled off.
+- Fix for [#7](https://github.com/icylace/CursorRuler/issues/7):  Dynamic rulers were not being cleared when CursorRuler was disabled or toggled off.
 - Improved handling of `is_widget`.
 
 2016-07-24
