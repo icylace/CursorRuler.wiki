@@ -1,3 +1,10 @@
+## Unreleased
+
+2016-07-28
+
+- Fix for [#14](https://github.com/icylace/CursorRuler/issues/14):  The `rulers` user setting would not be handled correctly if it was set to a number value.
+
+
 ## 1.1.6
 
 2016-07-27
