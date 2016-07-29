@@ -20,4 +20,6 @@
 
 ## Related Plugins
 
-[Cross](https://github.com/chancedai/sublime-cross) - I found out about it on February 20, 2013.  This plugin predates CursorRuler by about a month.
+[Cross](https://github.com/chancedai/sublime-cross) - I found out about this Sublime Text plugin on February 20, 2013.  It predates CursorRuler by about a month.
+
+[rulerz](https://atom.io/packages/rulerz) - This [Atom](https://atom.io/) plugin does cursor rulers.
