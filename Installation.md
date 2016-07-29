@@ -18,7 +18,7 @@ Clone the CursorRuler repository while in your Sublime Text's packages folder:
 git clone https://github.com/icylace/CursorRuler.git
 ```
 
-## The Packages Folder for Sublime Text 2 and Sublime Text 3
+## Packages Folder for Sublime Text 2 and Sublime Text 3
 
 - macOS:
 
