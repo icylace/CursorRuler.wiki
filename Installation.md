@@ -3,11 +3,6 @@
 After installing [Package Control](https://packagecontrol.io/installation) restart Sublime Text and bring up the Command Palette (`Command+Shift+P` on macOS and `Control+Shift+P` on Linux/Windows).  Select `Package Control: Install Package`, wait while Package Control fetches the latest package list, then select CursorRuler when the list appears.
 
 
-## Without Git
-
-Download the latest source from [GitHub](https://github.com/icylace/CursorRuler) and then copy the CursorRuler folder to your Sublime Text's packages folder.
-
-
 ## With Git
 
 Clone the CursorRuler repository while in your Sublime Text's packages folder:
@@ -15,6 +10,11 @@ Clone the CursorRuler repository while in your Sublime Text's packages folder:
 ```Shell
 git clone https://github.com/icylace/CursorRuler.git
 ```
+
+
+## Without Git
+
+Download the latest source from [GitHub](https://github.com/icylace/CursorRuler) and then copy the CursorRuler folder to your Sublime Text's packages folder.
 
 
 ## Location of the Packages Folder
