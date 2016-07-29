@@ -1,4 +1,4 @@
-**CursorRuler** is a plugin for the Sublime Text editor which marks the current cursor position(s) using dynamic rulers.
+**CursorRuler** is a plugin for [Sublime Text](https://www.sublimetext.com/) which marks the current cursor position(s) using dynamic rulers.
 
 
 ## Why Is This Useful?
