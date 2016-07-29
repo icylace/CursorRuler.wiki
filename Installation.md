@@ -18,21 +18,14 @@ Clone the CursorRuler repository while in your Sublime Text's packages folder:
 git clone https://github.com/icylace/CursorRuler.git
 ```
 
-## Packages Folder for Sublime Text 2 and Sublime Text 3
 
-- macOS:
+## Packages Folder
 
-		~/Library/Application Support/Sublime Text 2/Packages
-		~/Library/Application Support/Sublime Text 3/Packages
+| OS      | Sublime Text 3 | Sublime Text 2 |
+| ------- | -------------- | -------------- |
+| macOS   | ~/Library/Application Support/Sublime Text 2/Packages | ~/Library/Application Support/Sublime Text 3/Packages
+| Linux   | ~/.Sublime Text 2/Packages | ~/.Sublime Text 3/Packages
+| Windows | %APPDATA%\Sublime Text 2\Packages | %APPDATA%\Sublime Text 3\Packages
 
-- Linux:
-
-		~/.Sublime Text 2/Packages
-		~/.Sublime Text 3/Packages
-
-- Windows:
-
-		%APPDATA%\Sublime Text 2\Packages
-		%APPDATA%\Sublime Text 3\Packages
 
 Another way of getting the path of the packages folder is to open up Sublime Text's Python console by pressing `` Ctrl+` `` (backtick) and then typing `sublime.packages_path()` in it's input field and then pressing enter.
