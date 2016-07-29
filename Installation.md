@@ -17,7 +17,7 @@ git clone https://github.com/icylace/CursorRuler.git
 ```
 
 
-## Packages Folder
+## Location of the Packages Folder
 
 | OS      | Sublime Text 3 | Sublime Text 2 |
 | ------- | -------------- | -------------- |
