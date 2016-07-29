@@ -1,4 +1,4 @@
-## With Package Control
+## With Package Control _(preferred)_
 
 The easiest way to install CursorRuler is through [Package Control](https://packagecontrol.io/installation).
 
