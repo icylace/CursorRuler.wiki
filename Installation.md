@@ -2,7 +2,7 @@
 
 The easiest way to install CursorRuler is through [Package Control](https://packagecontrol.io/installation).
 
-After installing Package Control, restart Sublime Text and bring up the Command Palette (`Command+Shift+P` on OS X and `Control+Shift+P` on Linux/Windows).  Select `Package Control: Install Package`, wait while Package Control fetches the latest package list, then select CursorRuler when the list appears.
+After installing Package Control, restart Sublime Text and bring up the Command Palette (`Command+Shift+P` on macOS and `Control+Shift+P` on Linux/Windows).  Select `Package Control: Install Package`, wait while Package Control fetches the latest package list, then select CursorRuler when the list appears.
 
 
 ## Without Git
@@ -20,7 +20,7 @@ git clone https://github.com/icylace/CursorRuler.git
 
 ## The Packages Folder for Sublime Text 2 and Sublime Text 3
 
-- OS X:
+- macOS:
 
 		~/Library/Application Support/Sublime Text 2/Packages
 		~/Library/Application Support/Sublime Text 3/Packages
