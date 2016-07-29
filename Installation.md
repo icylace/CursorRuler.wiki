@@ -35,4 +35,4 @@ git clone https://github.com/icylace/CursorRuler.git
 		%APPDATA%\Sublime Text 2\Packages
 		%APPDATA%\Sublime Text 3\Packages
 
-Another way of getting the path of the packages folder is to open up Sublime Text's Python console by pressing `Ctrl+``` (backtick) and then typing `sublime.packages_path()` in it's input field and then pressing enter.
+Another way of getting the path of the packages folder is to open up Sublime Text's Python console by pressing `` Ctrl+` `` (backtick) and then typing `sublime.packages_path()` in it's input field and then pressing enter.
