@@ -13,7 +13,7 @@
 
 - On ST2 it doesn't work on previewed files.  Perhaps this is beneficial as an indicator for when you're looking at previewed files?
 
-- While moving a selected group of text with the mouse the insertion-point cursor is not shown with its own dynamic ruler.  Though, this is probably preferable since this distinguishes the editing cursors from the insertion-point cursors.
+- While moving a selected group of text with the mouse, the insertion-point cursor is not shown with its own dynamic ruler.  Though, this is probably preferable since this distinguishes the editing cursors from the insertion-point cursors.
 
 - In versions of CursorRuler older than 1.1.6, if CursorRuler is added to the `ignored_packages` list in the user preferences then upon saving the preferences any open files that have cursor rulers on them will retain those rulers as permanent static rulers.  The only way to remove those static rulers would be to either no longer ignore the plugin or reopen the files that are affected.
 
