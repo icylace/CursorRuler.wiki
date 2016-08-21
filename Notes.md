@@ -7,7 +7,7 @@
 - In ST3 build 3012 and older the `add_on_change()` method was not implemented and therefore CursorRuler will not use it.  In ST2 and also ST3 build 3013 and later it is available and CursorRuler will use it.
 
 
-## Known Minor Bugs
+## Known Minor Issues
 
 - In ST3 the standard shortcut key for the `Wrap Paragraph at Ruler` menu item (`⌥⌘Q` on OS X, `Alt+Q` on Linux and Windows) is rebound to instead use the `CursorRuler: Wrap Lines` command for doing proper line wrapping.  However, using the `Wrap Paragraph at Ruler` menu item without the shortcut key still uses the normal wrapping command.  It seems there isn't a way to override ST's default menu items in that sort of way.  For details look [here](https://github.com/icylace/CursorRuler/issues/3).
 
